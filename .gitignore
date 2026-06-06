@@ -1,0 +1,16 @@
+﻿# Python generated scripts
+work/g.py
+work/fix_*.py
+work/add_*.py
+work/check_*.py
+work/make_*.py
+work/rebuild_*.py
+work/verify_*.py
+work/fix_*.ps1
+work/write-game.ps1
+work/write_*.ps1
+
+# Temp files
+*.pyc
+__pycache__/
+.vs/
